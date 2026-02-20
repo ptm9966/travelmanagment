@@ -11,14 +11,14 @@ using ToursAndTravelsManagement.Data;
 namespace ToursAndTravelsManagement.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20240913064847_InitialMigration")]
-    partial class InitialMigration
+    [Migration("20251106095352_init")]
+    partial class init
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
-            modelBuilder.HasAnnotation("ProductVersion", "8.0.8");
+            modelBuilder.HasAnnotation("ProductVersion", "9.0.3");
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
                 {
